@@ -1,0 +1,21 @@
+\documentclass[../main.tex, class=report, crop=false]{standalone} % optional, for preamble consistency
+
+\usepackage{standalone}
+\usepackage{subfiles}
+\usepackage[a4paper, margin=1in]{geometry}
+\begin{document}
+
+\chapter*{Data}
+This is section 1 content.
+
+This section has a table:
+\begin{table}
+    \center
+    \caption{Some caption}
+	\label{tab: example_table}
+	\subfile{tables/table_data_overview}
+\end{table}
+
+
+
+\end{document}
