@@ -1,0 +1,21 @@
+\documentclass[../../../main.tex, class=report, crop=true]{standalone}
+
+\usepackage{makecell}
+\usepackage{hyperref}
+
+\begin{document}
+\begin{tabular}{|r p{8cm} c|}
+    \hline
+    \multicolumn{3}{|c|}{Satellite \& Land Use Data Sources} \\
+    \hline
+    Satellite & Observation Type & Format \\
+    \hline
+    \href{https://dataspace.copernicus.eu/data-collections/sentinel-data/sentinel-1}{Sentinel-1} & Radar C band SAR & Raster / SAR image \\
+    \href{https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-data/sentinel-2}{Sentinel-2} &  High-resolution, multi-spectral imaging for monitoring of vegetation, soil and water cover, as well as the observation of inland waterways and coastal areas & Raster / Multispectral image \\
+    \href{https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3}{Sentinel-3} & Sea surface topography, sea and land surface temperature, and ocean and land surface color with high accuracy and reliability & Raster / Altimetry \& SST \\
+    Sentinel-4 & Air Quality & NetCDF \\
+    \href{https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p}{Sentinel-5P} & Atmospheric monitoring & Raster \\
+    \href{https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel6.html}{Sentinel-6} & Sea level measurements & Raster / Altimetry \\
+    \hline
+\end{tabular}
+\end{document}

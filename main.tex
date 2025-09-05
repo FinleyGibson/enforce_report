@@ -5,12 +5,19 @@
 %% Page layout
 \usepackage[a4paper, margin=1in]{geometry}
 
+%% Bibliography
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{references.bib} % path to your .bib file
+
 \begin{document}
 
 \section{Introduction}
-This is the introduction.
+This is the introduction. There is also a reference \cite{CitekeyArticle}.
 
 % Include subfile
 \subfile{data/data} % path to subfile without .tex
+
+
+\printbibliography
 
 \end{document}

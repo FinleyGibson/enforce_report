@@ -1,20 +1,25 @@
 \documentclass[../main.tex, class=report, crop=false]{standalone} % optional, for preamble consistency
 
 \usepackage{standalone}
+\usepackage{hyperref}
 \usepackage{subfiles}
 \usepackage[a4paper, margin=1in]{geometry}
+
 \begin{document}
 
 \chapter*{Data}
 This is section 1 content.
 
-This section has a table:
+\section{Satellite Imagery}
+Satellite imagery is to be obtained from the Copernicus satellites. A summary of the these satellites comprising this service is shown in the table below:
 \begin{table}
     \center
     \caption{Some caption}
 	\label{tab: example_table}
-	\subfile{tables/table_data_overview}
+	\subfile{tables/satellites/table_satellites}
 \end{table}
+\subsection{Data Sources}
+There are many companies dealing in Copernicus data, both processed and unprocessed. But the main repository is the \href{https://dataspace.copernicus.eu/}{Copernicus Data Space Ecosystem}. Which offers Sentinel-One, Sentinel-Two, Sentinel-Three and Sentinel-5P as raw data and as precompiled data collections. An API is also provided for requesting more specific requests with a range of pay-scales for query volumes and different resolutions, both spatially and temporally.
 
 \subsection{Data Access}
 Several services exist to access data, but the two most prominent are:
@@ -22,13 +27,28 @@ Several services exist to access data, but the two most prominent are:
 This is the data infrastructure and platform that stores, organizes, and distributes the data from the Copernicus satellites. Provides free and open access to Sentinel data (raw, processed, analysis-ready). It offers APIs, cloud-based tools, and services for downloading, searching, and processing satellite imagery.
 \subsubsection{Google Earth Engine(GEE)}
 This is a cloud computing and analysis platform developed by Google. It doesn’t launch satellites itself but hosts large datasets (including some Copernicus Sentinel collections) and also allows users to run large-scale geospatial analysis directly in the cloud using its JavaScript/Python APIs.
-\subsection{Data Interface}
+\subsection{Python Interfaces}
 \subsubsection{Google Earth Engine(GEE)}
-\subsubsection{}
+\subsubsection{openeo}
 \section{Geography \& Land use}
 Some text.
-\section{Water Quality \& Hydrology}
-Some text.
+\section{Water Quality,  Hydrology \& Weather}
+\subsection{Rainfall}
+Then Environment Agency provides an API to query rainfall data for the UK. I have tested and demonstrated the ability to do this and to get the monitoring station IDS for the area of interest.
+Available monitoring stations can be seen \href{https://environment.data.gov.uk/flood-monitoring/assets/demo/index.html}{here} but are UK only.
+\subsubsection{Alternatives}
+\begin{itemize}
+    \item \href{https://www.metoffice.gov.uk/services/data/datapoint}{Met Office DataPoint} - Depricated
+\end{itemize}
+
+\subsection{Temperature}
+\begin{itemize}
+    \item \href{https://github.com/meteostat/meteostat-python?tab=readme-ov-file}{meteostat} Pyhton library for querying weather stations for temperature readings.
+    \item Sentinel-5P
+\end{itemize}
+
+
+
 \section{Citizen Science}
 Some text.
 \section{Processed Data}
